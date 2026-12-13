@@ -1,0 +1,41 @@
+{
+ "Logistic Regression": {
+  "params": {
+   "clf__C": 0.1,
+   "clf__penalty": "l2",
+   "clf__solver": "liblinear"
+  },
+  "cv_auc_inner": 0.9152960658168992
+ },
+ "Naive Bayes": {
+  "params": {
+   "clf__var_smoothing": 0.1
+  },
+  "cv_auc_inner": 0.9122459716209717
+ },
+ "Decision Tree": {
+  "params": {
+   "clf__criterion": "gini",
+   "clf__max_depth": 4,
+   "clf__min_samples_leaf": 10
+  },
+  "cv_auc_inner": 0.8503989548260382
+ },
+ "SVM": {
+  "params": {
+   "clf__C": 10,
+   "clf__gamma": 0.001,
+   "clf__kernel": "rbf"
+  },
+  "cv_auc_inner": 0.9172639089305754
+ },
+ "Random Forest": {
+  "params": {
+   "clf__n_estimators": 100,
+   "clf__min_samples_leaf": 4,
+   "clf__max_features": "sqrt",
+   "clf__max_depth": 8
+  },
+  "cv_auc_inner": 0.9183872454705788
+ }
+}

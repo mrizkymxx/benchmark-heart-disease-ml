@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results/learning_curves.pkl
+results/log_*.txt
+report/*.docx
