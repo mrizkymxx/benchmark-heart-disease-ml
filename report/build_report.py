@@ -183,7 +183,8 @@ N = int(EDA["n"]); NPOS = EDA["kelas"]["1 (penyakit jantung)"]; NNEG = EDA["kela
 P([("BENCHMARK DAN DIAGNOSTIK MODEL PREDIKTIF PENYAKIT JANTUNG: PERBANDINGAN REGRESI LOGISTIK, NAÏVE BAYES, DECISION TREE, SVM, DAN RANDOM FOREST DENGAN TUNING HYPERPARAMETER", "b")],
   align="c", after=6, size=14)
 P([("Muhammad Rizky (NIM 231250000522)", "b")], align="c", after=0, size=12)
-P("Program Studi S1 Sistem Informasi, Fakultas Sains dan Teknologi, Universitas Islam Nahdlatul Ulama (UNISNU) Jepara", align="c", after=10, size=11)
+P("Program Studi S1 Sistem Informasi, Fakultas Sains dan Teknologi, Universitas Islam Nahdlatul Ulama (UNISNU) Jepara", align="c", after=0, size=11)
+P("Mata kuliah Data Mining. Dosen pengampu: Dr. Agus Subhan Akbar, S.Kom., M.Kom.", align="c", after=10, size=11)
 
 doc.add_heading("Abstrak", level=1)
 P([(f"Penelitian ini membandingkan lima algoritma klasifikasi terawasi, yaitu regresi logistik, Naïve Bayes, Decision Tree, Support Vector Machine (SVM), dan Random Forest, "
@@ -276,7 +277,7 @@ P("Tuning dan learning curve memakai hyperparameter dari pencarian pada seluruh 
 
 doc.add_heading("2.2.5 Perangkat lunak", level=3)
 P("Analisis utama ditulis dalam Python 3.11 dengan scikit-learn (Pedregosa et al., 2011), pandas, dan matplotlib, seluruhnya dengan seed acak tetap (42) agar dapat direproduksi. "
-  "Sebagai verifikasi independen dan dokumentasi alur visual, model baseline juga dijalankan pada Orange Data Mining (Demšar et al., 2013) versi 3.41, dengan workflow File → Test and Score → Confusion Matrix dan ROC Analysis.", indent=1.0)
+  "Sebagai verifikasi independen dan dokumentasi alur visual, model baseline juga dijalankan pada Orange Data Mining (Demšar et al., 2013) versi 3.41, dengan workflow File → Test and Score → Confusion Matrix dan ROC Analysis. Seluruh kode, data, hasil, dan workflow tersedia di repositori https://github.com/mrizkymxx/benchmark-heart-disease-ml.", indent=1.0)
 
 # ---------------- 3. Hasil ----------------
 doc.add_heading("3. Hasil dan Pembahasan", level=1)
